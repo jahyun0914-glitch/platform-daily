@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "platform-daily",
+ "name": "플랫폼영업팀 Daily Newsletter",
+ "cover_word": "PLAT",
+ "description": "개인 대출 시장·가계대출 규제·고객 동향 뉴스와 주요 지표를 평일 오전 9시에 정리합니다.",
+ "frequency_label": "평일 오전 9시",
+ "team": "하나캐피탈 플랫폼영업팀",
+ "news_title": "개인금융 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "09:00",
+ "web_url": "https://jahyun0914-glitch.github.io/platform-daily",
  "hub_url": ""
 }
