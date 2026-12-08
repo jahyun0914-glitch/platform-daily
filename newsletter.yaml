@@ -6,10 +6,10 @@
 id: platform-daily             # 영문 소문자·숫자·하이픈. 저장소 이름과 같게 (예: finance-daily)
 name: 플랫폼영업팀 Daily Newsletter # 뉴스레터 이름 (사이트 제목, 텔레그램 첫 줄 [이름])
 cover_word: PLAT               # 사이트 바닥 큰 글자 (2~4자)
-description: 개인 대출 시장·가계대출 규제·고객 동향 뉴스와 주요 지표를 평일 오전 9시에 정리합니다.
+description: 렌탈·팩토링 시장과 렌탈사 동향, 팩토링 확장 산업 뉴스를 평일 오전 9시에 정리합니다.
 frequency_label: 평일 오전 9시
 team: 하나캐피탈 플랫폼영업팀
-news_title: 개인금융 동향         # 사이트 '이번 호 ○○' 제목
+news_title: 렌탈·팩토링 동향       # 사이트 '이번 호 ○○' 제목
 
 site_url: "https://jahyun0914-glitch.github.io/platform-daily" # 예: https://아이디.github.io/finance-daily
 github_repo: "jahyun0914-glitch/platform-daily" # 예: 아이디/finance-daily
