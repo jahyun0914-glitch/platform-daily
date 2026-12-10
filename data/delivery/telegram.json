@@ -12,6 +12,12 @@
    "hash": "110ca75ffae7c3b0",
    "sent_at": "2026-12-09T09:00:01+09:00",
    "edited_at": null
+  },
+  "2026-12-10": {
+   "message_id": 4,
+   "hash": "b91f52fc6cca8ab5",
+   "sent_at": "2026-12-10T09:00:00+09:00",
+   "edited_at": null
   }
  },
  "check": {
@@ -19,12 +25,12 @@
   "bot": "@hc_platform_daily_bot",
   "chat": "@hc_platform_daily",
   "title": "플랫폼영업팀 Daily Newsletter",
-  "subscribers": 2,
+  "subscribers": 3,
   "error": null,
-  "at": "2026-12-09T08:12:50+09:00"
+  "at": "2026-12-10T08:14:01+09:00"
  },
  "last": {
-  "at": "2026-12-09T09:00:01+09:00",
-  "result": "2026-12-09 게시"
+  "at": "2026-12-10T09:00:00+09:00",
+  "result": "2026-12-10 게시"
  }
 }
